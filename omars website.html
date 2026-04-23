@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wander Dubai, Monaco & Zanzibar</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar-left">
+      <span class="brand">Wander</span>
+      <span class="support">24/7 Help • Live chat ready</span>
+    </div>
+    <div class="topbar-right">
+      <a class="top-link" href="#signin">Sign In</a>
+      <a class="top-button" href="#register">Register</a>
+    </div>
+  </div>
+  <header class="hero">
+    <div class="hero-content">
+      <p class="eyebrow">Travel today</p>
+      <h1>Wander Dubai, Monaco & Zanzibar</h1>
+      <p>Luxury city escapes, Mediterranean glamour, and tropical island paradise in one unforgettable journey.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#book-now">Book Your Trip</a>
+        <a class="btn btn-secondary" href="#offers">Today’s Top Deals</a>
+      </div>
+    </div>
+  </header>
+  <nav class="topnav">
+    <a href="#dubai">Dubai</a>
+    <a href="#monaco">Monaco</a>
+    <a href="#zanzibar">Zanzibar</a>
+    <a href="#attractions" class="nav-attractions">🎯 Attractions</a>
+    <a href="#restaurants" class="nav-restaurants">🍽️ Restaurants</a>
+    <a href="#maps" class="nav-maps">🗺️ Maps</a>
+    <a href="#transport" class="nav-taxi">🚕 Transport</a>
+    <a href="#hosting" class="nav-hosting">🏠 Host</a>
+    <a href="#book-now" class="nav-book">✈ Book</a>
+  </nav>
+  <main>
+    <section class="booking-section" id="book-now">
+      <h2>Plan & Book Your Adventure</h2>
+      <div class="booking-stats">
+        <div class="stat-item">
+          <strong>482</strong>
+          <span>Travelers booking today</span>
+        </div>
+        <div class="stat-item">
+          <strong>12</strong>
+          <span>Top deals live now</span>
+        </div>
+        <div class="stat-item">
+          <strong>24/7</strong>
+          <span>Help support available</span>
+        </div>
+      </div>
+      <div class="booking-grid">
+        <div class="booking-card flight-card">
+          <div class="booking-icon">✈️</div>
+          <h3>Book Flights</h3>
+          <p class="booking-copy">Find the best routes, compare prices, and book with flexible return options.</p>
+          <form class="booking-form">
+            <div class="form-group">
+              <label>From</label>
+              <input type="text" placeholder="Your city" required>
+            </div>
+            <div class="form-group">
+              <label>To</label>
+              <select required>
+                <option value="">Select destination</option>
+                <option value="dubai">Dubai</option>
+                <option value="monaco">Monaco</option>
+                <option value="zanzibar">Zanzibar</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Departure</label>
+              <input type="date" required>
+            </div>
+            <div class="form-group">
+              <label>Return</label>
+              <input type="date" required>
+            </div>
+            <button type="submit" class="btn-book">Search Flights</button>
+          </form>
+        </div>
+        <div class="booking-card hotel-card">
+          <div class="booking-icon">🏨</div>
+          <h3>Book Hotels</h3>
+          <p class="booking-copy">Find premium rooms with flexible check-in, guest count options, and easy search.</p>
+          <form class="booking-form">
+            <div class="form-group">
+              <label>Destination</label>
+              <select required>
+                <option value="">Select city</option>
+                <option value="dubai">Dubai</option>
+                <option value="monaco">Monaco</option>
+                <option value="zanzibar">Zanzibar</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Check-in</label>
+              <input type="date" required>
+            </div>
+            <div class="form-group">
+              <label>Check-out</label>
+              <input type="date" required>
+            </div>
+            <div class="form-group">
+              <label>Guests</label>
+              <input type="number" min="1" max="6" value="1" required>
+            </div>
+            <button type="submit" class="btn-book">Search Hotels</button>
+          </form>
+        </div>
+      </div>
+    </section>
+    <section class="offers-section" id="offers">
+      <h2>🔥 Today’s Top Deals</h2>
+      <div class="offers-grid">
+        <article class="offer-card offer-dubai">
+          <img class="offer-image" src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=900&q=80" alt="Flight to Dubai" loading="lazy">
+          <span class="offer-badge">Dubai</span>
+          <h3>Luxury stay + flight bundle</h3>
+          <p>Save 30% on premium hotels and direct flights. Includes desert safari and city tour.</p>
+          <div class="offer-price">From $899</div>
+        </article>
+        <article class="offer-card offer-monaco">
+          <img class="offer-image" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80" alt="Monaco Grand Prix and coastline" loading="lazy">
+          <span class="offer-badge">Monaco</span>
+          <h3>Riviera escape offer</h3>
+          <p>Enjoy a 3-night stay with guided Monaco tour, a harbor cruise, and a glimpse of the legendary F1 circuit.</p>
+          <div class="offer-price">From $1,250</div>
+        </article>
+        <article class="offer-card offer-zanzibar">
+          <img class="offer-image" src="https://images.unsplash.com/photo-1525879000485-2df1e2500c22?auto=format&fit=crop&w=900&q=80" alt="Zanzibar beach resort" loading="lazy">
+          <span class="offer-badge">Zanzibar</span>
+          <h3>Beach resort getaway</h3>
+          <p>Relax with all-inclusive beachfront resort pricing, island spice tours, and a visit to Prison Island.</p>
+          <div class="offer-price">From $720</div>
+        </article>
+      </div>
+    </section>
+    <section class="intro" id="destinations">
+      <h2>Your next unforgettable journey</h2>
+      <p>Explore the bold architecture and desert luxury of Dubai, the glamorous coast of Monaco, and the pristine beaches and spice-scented streets of Zanzibar.</p>
+      <p>Each destination offers a unique mix of culture, food, adventure, and relaxation — from dramatic city views to peaceful island sunsets.</p>
+    </section>
+    <section class="card card-image reverse" id="dubai">
+      <img src="https://images.unsplash.com/photo-1528909514045-2fa4ac7a08ba?auto=format&fit=crop&w=1200&q=80" alt="Dubai skyline at sunset" loading="lazy">
+      <div>
+        <h2>Dubai</h2>
+        <p>Visit the city of futuristic skyscrapers, lavish resorts, and world-class experiences — including the legendary 7-star Burj Al Arab.</p>
+      </div>
+      <ul>
+        <li>Burj Khalifa observation deck</li>
+        <li>Burj Al Arab hotel experience — Dubai’s iconic 7-star landmark</li>
+        <li>Desert safari with sunset dinner</li>
+        <li>Dubai Mall and fountain show</li>
+        <li>Palm Jumeirah beach clubs</li>
+        <li>Dubai Fountain spectacular</li>
+        <li>Dubai Frame viewpoint</li>
+        <li>Jumeirah Mosque architecture</li>
+      </ul>
+      <div class="destination-gallery">
+        <img src="https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&fit=crop&w=400&q=80" alt="Dubai desert safari" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1546412414-73e13a1e5e5e?auto=format&fit=crop&w=400&q=80" alt="Dubai Mall fountain" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1549122728-f519709caa9c?auto=format&fit=crop&w=400&q=80" alt="Burj Khalifa" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1546997958-0c7d86d9a4ca?auto=format&fit=crop&w=400&q=80" alt="Burj Al Arab hotel" loading="lazy">
+      </div>
+      <div class="destination-gallery dubai-gallery">
+        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=400&q=80" alt="Dubai Marina at night" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=400&q=80" alt="Burj Khalifa illuminated" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=400&q=80" alt="Palm Jumeirah aerial view" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=400&q=80" alt="Dubai skyline from the water" loading="lazy">
+      </div>
+      <details class="more-info">
+        <summary>Read more about Dubai</summary>
+        <p>Dubai blends modern luxury with unforgettable moments: rooftop brunches, an indoor ski slope, and evening desert camps under the stars.</p>
+        <p>Experience the legendary Burj Al Arab with its 7-star aura, explore creative neighborhoods like Al Quoz, take a boat ride along Dubai Creek, and sample Emirati cuisine in the city’s lively souks.</p>
+        <p>Explore the world’s largest shopping mall, enjoy traditional Arabic hospitality, and witness the futuristic vision of this desert metropolis.</p>
+      </details>
+    </section>
+    <section class="card card-image" id="monaco">
+      <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1200&q=80" alt="Monaco coastline with yachts" loading="lazy">
+      <div>
+        <h2>Monaco</h2>
+        <p>Discover the elegance of the Riviera with royal palaces, luxury yachts, iconic racing heritage, and the world-famous Formula 1 Grand Prix.</p>
+      </div>
+      <ul>
+        <li>Monte Carlo Casino</li>
+        <li>Prince’s Palace and Old Town</li>
+        <li>Port Hercules luxury marina</li>
+        <li>Oceanographic Museum</li>
+        <li>Jardin Exotique cliff gardens</li>
+        <li>Saint Nicholas Cathedral</li>
+        <li>Larvotto Beach promenade</li>
+        <li>Monaco F1 Grand Prix circuit experience</li>
+        <li>Watch Max Verstappen’s iconic Monaco race moment</li>
+      </ul>
+      <div class="destination-gallery">
+        <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=400&q=80" alt="Monte Carlo Casino" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=400&q=80" alt="Monaco palace" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?auto=format&fit=crop&w=400&q=80" alt="Monaco marina" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1529421305089-5dfa1c1a0f8e?auto=format&fit=crop&w=400&q=80" alt="Monaco F1 race" loading="lazy">
+      </div>
+      <details class="more-info">
+        <summary>Read more about Monaco</summary>
+        <p>Monaco is small but full of stylish surprises: luxury shopping streets, cliffside gardens, and the famous Formula 1 Grand Prix route.</p>
+        <p>Enjoy fresh seafood by the marina, catch a sunset from Larvotto Beach, and wander through the charming squares of Monaco-Ville.</p>
+        <p>Discover the principality's rich history, indulge in high-end shopping on Avenue des Beaux-Arts, and experience the thrill of the Monaco Grand Prix circuit on race day.</p>
+      </details>
+    </section>
+    <section class="card card-image reverse" id="zanzibar">
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80" alt="Zanzibar beach and palm trees" loading="lazy">
+      <div>
+        <h2>Zanzibar</h2>
+        <p>Relax on white sand beaches, explore historic Stone Town, visit Prison Island, and swim coral-filled blue waters.</p>
+      </div>
+      <ul>
+        <li>Stone Town heritage tour</li>
+        <li>Prison Island & giant tortoise sanctuary</li>
+        <li>Snorkeling and dhow cruises</li>
+        <li>Spice farm excursions</li>
+        <li>Jozani Forest nature reserve</li>
+        <li>Nungwi Beach relaxation</li>
+        <li>Mangrove forest boat tours</li>
+      </ul>
+      <div class="destination-gallery">
+        <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&w=400&q=80" alt="Stone Town Zanzibar" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=400&q=80" alt="Zanzibar beach" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1573843981267-be1999ff37cd?auto=format&fit=crop&w=400&q=80" alt="Zanzibar spice farm" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1500829243548-4fbf3f10d2ef?auto=format&fit=crop&w=400&q=80" alt="Prison Island Zanzibar" loading="lazy">
+      </div>
+      <details class="more-info">
+        <summary>Read more about Zanzibar</summary>
+        <p>Zanzibar offers a laid-back island vibe with spice market visits, sunset dhow sails, and beach dinners with fresh grilled seafood.</p>
+        <p>Visit Prison Island for giant tortoises and historic ruins, discover local Swahili culture, swim with vibrant coral life, and relax beneath palm trees on powder-soft sand.</p>
+        <p>Explore the UNESCO-listed Stone Town, visit traditional spice plantations, and experience authentic Swahili hospitality in this tropical paradise.</p>
+      </details>
+    </section>
+    <section class="plan">
+      <h2>Plan your adventure</h2>
+      <div class="plan-grid">
+        <article>
+          <h3>Best time to visit</h3>
+          <p>Dubai: November–March. Monaco: May–September. Zanzibar: June–October.</p>
+        </article>
+        <article>
+          <h3>Travel tips</h3>
+          <p>Pack layers for warm days and cool evenings, book top attractions early, and savor local cuisine.</p>
+        </article>
+        <article>
+          <h3>Route idea</h3>
+          <p>Start with Dubai’s modern energy, enjoy Monaco’s coastal glamour, then unwind in Zanzibar’s tropical calm.</p>
+        </article>
+      </div>
+    </section>
+    <section class="attractions-section" id="attractions">
+      <h2>🎯 Top Attractions</h2>
+      <div class="top-attraction-image">
+        <img src="https://images.unsplash.com/photo-1549880338-65ddcdfd017b?auto=format&fit=crop&w=1200&q=80" alt="Top travel attraction" loading="lazy">
+      </div>
+      <div class="attractions-grid">
+        <div class="attraction-card dubai-attractions">
+          <h3>Dubai Attractions</h3>
+          <ul>
+            <li>🌆 Burj Khalifa - World's tallest building</li>
+            <li>🛍️ Dubai Mall - Shopping & entertainment hub</li>
+            <li>🏜️ Desert Safari - Dunes, camel rides & BBQ</li>
+            <li>🏝️ Palm Jumeirah - Iconic artificial island</li>
+            <li>🎢 IMG Worlds - Theme park paradise</li>
+            <li>🕌 Sheikh Mohammed Centre - Cultural landmark</li>
+            <li>🚤 Dubai Marina - Waterfront luxury</li>
+            <li>⛷️ Ski Dubai - Indoor skiing experience</li>
+          </ul>
+        </div>
+        <div class="attraction-card monaco-attractions">
+          <h3>Monaco Attractions</h3>
+          <ul>
+            <li>🎰 Monte Carlo Casino - Legendary gaming palace</li>
+            <li>🏰 Prince's Palace - Royal residence tours</li>
+            <li>🌴 Jardin Exotique - Exotic gardens on cliffs</li>
+            <li>🚗 F1 Grand Prix Track - Racing heritage route</li>
+            <li>🏁 Max Verstappen race experience - See the F1 champion in Monaco</li>
+            <li>🚢 Port Hercules - Luxury yacht viewing</li>
+            <li>🖼️ Oceanographic Museum - Marine wonders</li>
+            <li>⛪ Saint Nicholas Cathedral - Historical church</li>
+            <li>🏖️ Larvotto Beach - Mediterranean shoreline</li>
+          </ul>
+        </div>
+        <div class="attraction-card zanzibar-attractions">
+          <h3>Zanzibar Attractions</h3>
+          <ul>
+            <li>🏛️ Stone Town - UNESCO heritage site</li>
+            <li>🐢 Prison Island - Tortoise sanctuary</li>
+            <li>🐠 Coral Reefs - Snorkeling paradise</li>
+            <li>🌅 Unguja Beach - White sand shores</li>
+            <li>🌿 Spice Farms - Clove plantation tours</li>
+            <li>⛵ Dhow Cruises - Traditional sailing trips</li>
+            <li>🏕️ Nungwi Village - Beach fishing village</li>
+            <li>🎭 Jozani Forest - Mangrove ecosystem</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="maps-section" id="maps">
+      <h2>🗺️ Destination Maps</h2>
+      <div class="maps-grid">
+        <div class="map-card">
+          <h3>Dubai Map</h3>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3611.8929259869346!2d55.27460731529156!3d25.2048395773673!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f43348c57b5dd%3A0x4a7e1febf0e35725!2sBurj%20Khalifa%2C%20Dubai!5e0!3m2!1sen!2sau!4v1635427234567" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+        <div class="map-card">
+          <h3>Monaco Map</h3>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2866.1386391144776!2d7.414828015734556!3d43.73833717104834!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12cdc1da51a5bfbd%3A0x8b3e2b3c3c3c3c3c!2sMonte%20Carlo%20Casino%2C%20Monaco!5e0!3m2!1sen!2sau!4v1635427567890" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+        <div class="map-card">
+          <h3>Zanzibar Map</h3>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3930.123456789012!2d39.1961!3d6.1627!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x185ddc91a7f8b3a1%3A0x1234567890abcdef!2sStone%20Town%2C%20Zanzibar!5e0!3m2!1sen!2sau!4v1635427890123" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+    <section class="resorts-section" id="resorts">
+      <h2>🏖️ Beach Resorts & Sunny Stays</h2>
+      <div class="resorts-grid">
+        <article class="resort-card">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80" alt="Zanzibar beach resort" loading="lazy">
+          <div class="resort-copy">
+            <span>Beachfront Resort</span>
+            <h3>Zanzibar Coconut Bay</h3>
+            <p>Relax steps from turquoise water with private beach access and local spice dinners.</p>
+          </div>
+        </article>
+        <article class="resort-card">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80" alt="Monaco coast resort" loading="lazy">
+          <div class="resort-copy">
+            <span>Riviera Escape</span>
+            <h3>Monaco Ocean View</h3>
+            <p>Luxury suite near the harbor with seaside pool and Monte Carlo access.</p>
+          </div>
+        </article>
+        <article class="resort-card">
+          <img src="https://images.unsplash.com/photo-1493558103817-58b2924bce98?auto=format&fit=crop&w=900&q=80" alt="Dubai resort beach" loading="lazy">
+          <div class="resort-copy">
+            <span>Desert & Beach</span>
+            <h3>Dubai Palm Paradise</h3>
+            <p>Elegant resort on Palm Jumeirah with private cabanas and city skyline views.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="restaurants-section" id="restaurants">
+      <h2>🍽️ Top Restaurants</h2>
+      <div class="restaurants-grid">
+        <div class="restaurant-card dubai-restaurants">
+          <img class="restaurant-image" src="https://images.unsplash.com/photo-1541544186120-3ae5e69fe1b9?auto=format&fit=crop&w=900&q=80" alt="Dubai dining experience" loading="lazy">
+          <h3>Dubai Restaurants</h3>
+          <ul>
+            <li>🍽️ Al Muntaha - Fine dining at Burj Al Arab</li>
+            <li>🍣 Nobu Dubai - Japanese fusion cuisine</li>
+            <li>🍤 Pierchic! - Seafood with Dubai Marina views</li>
+            <li>🥗 The Ivy - Modern British brasserie</li>
+            <li>🥩 BLT Prime - Steakhouse in Dubai Mall</li>
+            <li>🍲 Al Hadheerah - Emirati traditional dining</li>
+            <li>🍷 Armani/Hashi - Italian-Japanese at Armani Hotel</li>
+            <li>🌆 At.mosphere - Highest restaurant in the world</li>
+          </ul>
+        </div>
+        <div class="restaurant-card monaco-restaurants">
+          <img class="restaurant-image" src="https://images.unsplash.com/photo-1544367567-0f2fcb009e4b?auto=format&fit=crop&w=900&q=80" alt="Monaco dining" loading="lazy">
+          <h3>Monaco Restaurants</h3>
+          <ul>
+            <li>🍽️ Louis XV - Michelin-starred French cuisine</li>
+            <li>🥗 Le Jardin - Mediterranean garden dining</li>
+            <li>🍣 Yoshi - Sushi and Japanese specialties</li>
+            <li>☕ Café de Paris - Iconic café with harbor views</li>
+            <li>🍤 Rampoldi - Italian trattoria</li>
+            <li>🥩 Buddha Bar - Asian fusion with nightlife</li>
+            <li>🍷 Blue Gin - Cocktails and light bites</li>
+            <li>🌊 La Note Bleue - Seafood by the sea</li>
+          </ul>
+        </div>
+        <div class="restaurant-card zanzibar-restaurants">
+          <img class="restaurant-image" src="https://images.unsplash.com/photo-1496417263034-38ec4f0b665a?auto=format&fit=crop&w=900&q=80" alt="Zanzibar restaurant" loading="lazy">
+          <h3>Zanzibar Restaurants</h3>
+          <ul>
+            <li>🍽️ The Rock Restaurant - Seafood on the cliff</li>
+            <li>🥥 Matemwe Bungalows - Beachfront dining</li>
+            <li>🐠 Blue Oyster - Fresh seafood and pizza</li>
+            <li>🌴 Forodhani Gardens - Night food market</li>
+            <li>🍲 Emerson & Green - Fusion cuisine</li>
+            <li>🥗 The Lighthouse - Italian and Swahili</li>
+            <li>🍤 Breezes Beach Club - Casual beach eats</li>
+            <li>🌅 Zanzibar Serena Inn - Local and international</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="taxi-section" id="transport">
+      <h2>🚕 Transportation & Taxis</h2>
+      <div class="taxi-grid">
+        <div class="taxi-card dubai-taxi">
+          <h3>Dubai Transportation</h3>
+          <div class="taxi-info">
+            <div class="info-item">
+              <strong>🚕 Taxis</strong>
+              <p>White taxis with meters. Flag fall: 3.5 AED (~$1). Download apps: Uber, Careem</p>
+            </div>
+            <div class="info-item">
+              <strong>🚌 Public Transport</strong>
+              <p>Modern metro system. Single ride: 2-3 AED. Buses available across the city</p>
+            </div>
+            <div class="info-item">
+              <strong>🚗 Car Rental</strong>
+              <p>Wide availability. Rates from 80-150 AED/day. International license required</p>
+            </div>
+            <div class="info-item">
+              <strong>💰 Cost (per km)</strong>
+              <p>Taxi: ~1.5-2 AED/km | Uber: ~1.25 AED/km</p>
+            </div>
+          </div>
+        </div>
+        <div class="taxi-card monaco-taxi">
+          <h3>Monaco Transportation</h3>
+          <div class="taxi-info">
+            <div class="info-item">
+              <strong>🚕 Taxis</strong>
+              <p>Metered white taxis. Flag fall: €5.20. Can request via phone or hail on street</p>
+            </div>
+            <div class="info-item">
+              <strong>🚌 Public Transport</strong>
+              <p>Clean bus network. Single ticket: €2. Free for residents. Limited but efficient</p>
+            </div>
+            <div class="info-item">
+              <strong>🚴 Biking</strong>
+              <p>Bike-sharing program available. Popular for short distances and city exploration</p>
+            </div>
+            <div class="info-item">
+              <strong>💰 Cost (per km)</strong>
+              <p>Taxi: ~€1.5-2/km | Monaco is very walkable & small</p>
+            </div>
+          </div>
+        </div>
+        <div class="taxi-card zanzibar-taxi">
+          <h3>Zanzibar Transportation</h3>
+          <div class="taxi-info">
+            <div class="info-item">
+              <strong>🚕 Taxis & Tuk-Tuks</strong>
+              <p>Yellow taxis & colorful tuk-tuks. Negotiate fares before boarding. ~2,000-5,000 TZS</p>
+            </div>
+            <div class="info-item">
+              <strong>🚌 Daladala (Bus)</strong>
+              <p>Local minibuses. Very affordable. 1,000-2,000 TZS for island routes</p>
+            </div>
+            <div class="info-item">
+              <strong>⛵ Water Transport</strong>
+              <p>Ferry boats, dhows. Island island hopping costs vary. 10,000-30,000 TZS</p>
+            </div>
+            <div class="info-item">
+              <strong>💰 Cost (per km)</strong>
+              <p>Taxi: ~500-800 TZS/km | Budget-friendly & scenic</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="hosting-section" id="hosting">
+      <h2>Host worry-free. We’ve got your back</h2>
+      <div class="hosting-content">
+        <div class="hosting-feature">
+          <h3>Your rental, your rules</h3>
+          <ul>
+            <li>Accept or decline bookings with Request to Book.</li>
+            <li>Manage your guests' expectations by setting up clear house rules.</li>
+          </ul>
+        </div>
+        <div class="hosting-feature">
+          <h3>Get to know your guests</h3>
+          <ul>
+            <li>Communicate with your guests before accepting their stay with pre-booking messaging.*</li>
+            <li>Access guest travel history insights.</li>
+          </ul>
+        </div>
+        <div class="hosting-feature">
+          <h3>Stay protected</h3>
+          <ul>
+            <li>Up to €/$/£1 million liability protection against claims from guests and neighbours at no extra cost with Partner Liability Insurance</li>
+            <li>Selection of damage protection options for you to choose.</li>
+          </ul>
+        </div>
+        <div class="hosting-cta">
+          <h3>Host with us today</h3>
+          <p>*Available for guest bookings made via mobile apps. Web version coming soon.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>Created for travel inspiration: Dubai, Monaco, Zanzibar, and for Mr Jamilus' work.</p>
+    <p>DONE BY MOHAMMED OMAR</p>
+    <p>Reference: <a href="https://visualcode.org" target="_blank" rel="noopener noreferrer">visualcode.org</a> and <a href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer">Google Maps</a></p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
